@@ -1,0 +1,11 @@
+.git/
+.github/
+.venv/
+agent/
+collector/
+docs/
+deploy/
+submission/
+*.md
+**/__pycache__/
+.env
