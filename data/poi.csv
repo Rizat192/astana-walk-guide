@@ -7,27 +7,29 @@ osm:node/12125755601,Sayajay аrt,arts_centre,51.183578,71.408178,,no,True,,,,,�
 osm:node/4916363251,Государственная академическая филармония им. Е. Рахмадиева,arts_centre,51.163679,71.42235,,,True,,,,,Арт-центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4916363251
 osm:node/3824846563,Органный зал Национальной академии музыки РК,arts_centre,51.173882,71.411011,,yes,True,,,,,Арт-центр. Доступно на коляске.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/3824846563
 osm:node/5126825313,Столичный Цирк,arts_centre,51.145069,71.418911,,,True,,,,,Арт-центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5126825313
-wikidata:Q4230441,"концертный зал ""Астана""",arts_centre,51.163611,71.421944,,,True,,,,,"Концертный зал «Астана» — достопримечательность Астаны, место проведения общественно-государственных мероприятий. В 1982 году был включен в список памятников истории и культуры республиканского значения и охраняется государством.",wikipedia,244,False,Wikidata,https://www.wikidata.org/wiki/Q4230441
+wikidata:Q4230441,"концертный зал ""Астана""",arts_centre,51.163611,71.421944,,,True,,,,,"Концертный зал «Астана» — достопримечательность Астаны, место проведения общественно-государственных мероприятий. В 1982 году был включен в список памятников истории и культуры республиканского значения и охраняется государством.",wikipedia,236,False,Wikidata,https://www.wikidata.org/wiki/Q4230441
 osm:way/1460763574,25-ти летие Независимости,attraction,51.093452,71.417564,,,True,,,,,Достопримечательность.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1460763574
 osm:way/240921034,Ailand,attraction,51.148123,71.416769,Mo-Su 10:00-22:00,,True,,"Қорғалжын тас жолы, 2",,,Достопримечательность.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/240921034
 osm:way/1449322335,Gold Mine Coaster,attraction,51.132224,71.403931,,,,,,,,Достопримечательность.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1449322335
-wikidata:Q1542507,Grand Alatau,attraction,51.161944,71.419722,,,,,,,,"Grand Alatau is a residential building complex situated in Astana, Kazakhstan. The development consists of four high-rise buildings, the tallest of which reaches a height of 153 m and contains 43 floors. As of 2026, the 43-story tower currently stands as the tallest residential building in Kazakhstan.",wikipedia,147,False,Wikidata,https://www.wikidata.org/wiki/Q1542507
+wikidata:Q1542507,Grand Alatau,attraction,51.161944,71.419722,,,,,,,,"Grand Alatau is a residential building complex situated in Astana, Kazakhstan. The development consists of four high-rise buildings, the tallest of which reaches a height of 153 m and contains 43 floors. As of 2026, the 43-story tower currently stands as the tallest residential building in Kazakhstan.",wikipedia,125,False,Wikidata,https://www.wikidata.org/wiki/Q1542507
+osm:way/236541564,KADEX,attraction,51.040351,71.472887,,,,,,,,Достопримечательность.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/236541564
+osm:way/236541919,KADEX,attraction,51.03862,71.476821,,,,,,,,Достопримечательность.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/236541919
 osm:way/1449322336,Pop Up,attraction,51.132213,71.404146,,,,,,,,Достопримечательность.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1449322336
-wikidata:Q28402868,Ramstore Bridge,attraction,51.15185,71.428037,,,,,,,,"The Qaraötkel Bridge, also known as Ramstor Bridge is an arch bridge spanning the Ishim River in Astana, Kazakhstan. It was built between 2007 and 2008 as a road bridge crossing the Ishim River.",wikipedia,65,False,Wikidata,https://www.wikidata.org/wiki/Q28402868
-wikidata:Q25495527,Talan Towers,attraction,51.12466,71.43232,,,,,,,,"Talan Towers — общественно-деловой комплекс, расположенный в городе Астана, Казахстан. Комплекс состоит из подиума и двух башен с офисными, торговыми, гостиничными и жилыми помещениями. В 30-этажной башне Talan Towers Offices расположен бизнес-центр, в 25-этажной The Ritz-Carlton отель и апартаменты.",wikipedia,239,False,Wikidata,https://www.wikidata.org/wiki/Q25495527
-wikidata:Q413579,Ак орда,attraction,51.125833,71.446389,,,,,,,,"Акорда — резиденция президента Казахстана. Является штаб-квартирой Администрации Президента. Расположена на левом берегу реки Ишим в столице Казахстана Астане, в начале бульвара Нуржол, в 1000 метрах от монумента столицы Байтерек.",wikipedia,2021,False,Wikidata,https://www.wikidata.org/wiki/Q413579
-wikidata:Q16632800,Барыс Арена,attraction,51.109214,71.394822,,,,,,,,"«Многофункциональный ледовый дворец» — спортивный комплекс в Астане, домашняя арена местного ХК «Барыс», выступающего в Континентальной хоккейной лиге.",wikipedia,2872,False,Wikidata,https://www.wikidata.org/wiki/Q16632800
-wikidata:Q97165482,Больница купца Степана Кубрина,attraction,51.174245,71.425678,,,,,,,,Больница купца Степана Кубрина — памятник архитектуры начала XX века в Астане. Входит в список памятников истории и культуры местного значения.,wikipedia,58,False,Wikidata,https://www.wikidata.org/wiki/Q97165482
+wikidata:Q28402868,Ramstore Bridge,attraction,51.15185,71.428037,,,,,,,,"The Qaraötkel Bridge, also known as Ramstor Bridge is an arch bridge spanning the Ishim River in Astana, Kazakhstan. It was built between 2007 and 2008 as a road bridge crossing the Ishim River.",wikipedia,53,False,Wikidata,https://www.wikidata.org/wiki/Q28402868
+wikidata:Q25495527,Talan Towers,attraction,51.12466,71.43232,,,,,,,,"Talan Towers — общественно-деловой комплекс, расположенный в городе Астана, Казахстан. Комплекс состоит из подиума и двух башен с офисными, торговыми, гостиничными и жилыми помещениями. В 30-этажной башне Talan Towers Offices расположен бизнес-центр, в 25-этажной The Ritz-Carlton отель и апартаменты.",wikipedia,220,False,Wikidata,https://www.wikidata.org/wiki/Q25495527
+wikidata:Q413579,Ак орда,attraction,51.125833,71.446389,,,,,,,,"Акорда — резиденция президента Казахстана. Является штаб-квартирой Администрации Президента. Расположена на левом берегу реки Ишим в столице Казахстана Астане, в начале бульвара Нуржол, в 1000 метрах от монумента столицы Байтерек.",wikipedia,1987,False,Wikidata,https://www.wikidata.org/wiki/Q413579
+wikidata:Q16632800,Барыс Арена,attraction,51.109214,71.394822,,,,,,,,"«Многофункциональный ледовый дворец» — спортивный комплекс в Астане, домашняя арена местного ХК «Барыс», выступающего в Континентальной хоккейной лиге.",wikipedia,2945,False,Wikidata,https://www.wikidata.org/wiki/Q16632800
+wikidata:Q97165482,Больница купца Степана Кубрина,attraction,51.174245,71.425678,,,,,,,,Больница купца Степана Кубрина — памятник архитектуры начала XX века в Астане. Входит в список памятников истории и культуры местного значения.,wikipedia,54,False,Wikidata,https://www.wikidata.org/wiki/Q97165482
 wikidata:Q4155890,Дворец Независимости,attraction,51.1205,71.4721,,,,,,,,"Дворец Независимости — дворец в Астане. Во дворце проводятся официальные государственные мероприятия, форумы, совещания, встречи, съезды. Вместимость внутренних помещений, их техническое оснащение и комфорт в полной мере позволяют проводить и освещать события на высшем международном уровне.",wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q4155890
 wikidata:Q2119741,Дворец мира и согласия,attraction,51.123056,71.463611,,,,,,,,"Дворец мира и согласия — здание пирамидальной формы, созданное архитектором Норманом Фостером в столице Казахстана — Астане для проведения Съезда лидеров мировых и традиционных религий.",wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q2119741
 osm:way/1449322339,Динопарк,attraction,51.132437,71.404488,,,,,,,,Достопримечательность.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1449322339
-wikidata:Q97274773,Дом П. Г. Моисеева,attraction,51.166667,71.423123,,,,,,,,Дом П. Г. Моисеева — памятник архитектуры начала XX века в Астане. Входит в список памятников истории и культуры местного значения.,wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q97274773
-wikidata:Q97274797,Дом купца Д. В. Егорова,attraction,51.163834,71.42486,,,,,,,,Дом купца Д. В. Егорова — памятник архитектуры конца XIX — начала XX века в Астане. Входит в список памятников истории и культуры местного значения.,wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q97274797
-wikidata:Q97212648,Дом купца Силина,attraction,51.165028,71.42225,,,,,,,,Дом купца Ивана Силина — памятник архитектуры конца XIX — начала XX века в Астане. Памятник истории и культуры местного значения.,wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q97212648
+wikidata:Q97274773,Дом П. Г. Моисеева,attraction,51.166667,71.423123,,,,,,,,Дом П. Г. Моисеева — памятник архитектуры начала XX века в Астане. Входит в список памятников истории и культуры местного значения.,wikipedia,59,False,Wikidata,https://www.wikidata.org/wiki/Q97274773
+wikidata:Q97274797,Дом купца Д. В. Егорова,attraction,51.163834,71.42486,,,,,,,,Дом купца Д. В. Егорова — памятник архитектуры конца XIX — начала XX века в Астане. Входит в список памятников истории и культуры местного значения.,wikipedia,28,False,Wikidata,https://www.wikidata.org/wiki/Q97274797
+wikidata:Q97212648,Дом купца Силина,attraction,51.165028,71.42225,,,,,,,,Дом купца Ивана Силина — памятник архитектуры конца XIX — начала XX века в Астане. Памятник истории и культуры местного значения.,wikipedia,49,False,Wikidata,https://www.wikidata.org/wiki/Q97212648
 osm:node/10093885578,Дракон,attraction,51.132533,71.451044,,,,,,,,Достопримечательность.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/10093885578
-wikidata:Q97163750,Жилой дом доктора Ф. И. Благовещенского,attraction,51.171844,71.423481,,,,,,,,Жилой дом доктора Ф. И. Благовещенского — памятник архитектуры начала XX века в Астане. Входит в список памятников истории и культуры местного значения.,wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q97163750
-wikidata:Q97165888,Здание бывшей мусульманской школы,attraction,51.167815,71.42918,,,,,,,,Бывшая мусульманская школа — памятник архитектуры XIX века в Астане. В 1982 году здание было включено в список памятников истории и культуры Казахстана республиканского значения и взято под охрану государства.,wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q97165888
-wikidata:Q97165900,Здание городской управы,attraction,51.164822,71.416485,,,,,,,,Здание городской управы — памятник архитектуры конца XIX века в Астане. Входит в список памятников истории и культуры местного значения.,wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q97165900
+wikidata:Q97163750,Жилой дом доктора Ф. И. Благовещенского,attraction,51.171844,71.423481,,,,,,,,Жилой дом доктора Ф. И. Благовещенского — памятник архитектуры начала XX века в Астане. Входит в список памятников истории и культуры местного значения.,wikipedia,33,False,Wikidata,https://www.wikidata.org/wiki/Q97163750
+wikidata:Q97165888,Здание бывшей мусульманской школы,attraction,51.167815,71.42918,,,,,,,,Бывшая мусульманская школа — памятник архитектуры XIX века в Астане. В 1982 году здание было включено в список памятников истории и культуры Казахстана республиканского значения и взято под охрану государства.,wikipedia,68,False,Wikidata,https://www.wikidata.org/wiki/Q97165888
+wikidata:Q97165900,Здание городской управы,attraction,51.164822,71.416485,,,,,,,,Здание городской управы — памятник архитектуры конца XIX века в Астане. Входит в список памятников истории и культуры местного значения.,wikipedia,20,False,Wikidata,https://www.wikidata.org/wiki/Q97165900
 wikidata:Q97274875,Здание метеостанции,attraction,51.171057,71.394567,,,,,,,,Здание метеостанции — памятник архитектуры начала XX века в Астане. Входит в список памятников истории и культуры местного значения.,wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q97274875
 wikidata:Q1073439,Изумрудный квартал,attraction,51.130719,71.422394,,,,,,,,"«Изумрудный квартал» — комплекс из трёх высотных башен разной этажности в городе Астана. Строительство было начато в 2006 году. Комплекс введён в эксплуатацию в 2011 году. «Изумрудный квартал» является вторым по высоте зданием в Казахстане после башни ""Qazaqstan"" комплекса ""Абу-Даби Плаза"".",wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q1073439
 osm:way/1449322329,Конвой,attraction,51.132847,71.403812,,,,,,,,Достопримечательность.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1449322329
@@ -38,7 +40,6 @@ osm:node/10148735979,Олимпиада сақиналары,attraction,51.15407
 wikidata:Q2986461,Стадион им. Хаджимукана Мунайтпасова,attraction,51.162739,71.413312,,,,,,,,"Стадион им. Х. М. Мунайтпасова — стадион в столице Казахстана Астане, вмещающий 12 250 зрителей. Названа арена в честь легендарного борца Хаджимукана Мунайтпасова в 1986 году. Входит в структуру спорткомбината «Достык». Домашняя арена футбольного клуба «Женис».",wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q2986461
 osm:node/4529345494,Студия 1337,attraction,51.172339,71.414228,24/7,,,24_7,,+77763371337,https://1337.kz/,Достопримечательность. Работает круглосуточно.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4529345494
 osm:node/4209560711,Т34-85,attraction,51.155413,71.432347,,,,,,,,Достопримечательность.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4209560711
-osm:node/14087643081,Табун Лошадей,attraction,51.131837,71.414636,,,,,,,,Достопримечательность.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14087643081
 wikidata:Q97168850,Торговый дом купца Матвея Кубрина,attraction,51.165139,71.422889,,,,,,,,Торговый дом купца Матвея Кубрина — памятник архитектуры начала XX века в Астане. Памятник истории и культуры местного значения.,wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q97168850
 wikidata:Q97167320,Школа Косшыгулова,attraction,51.167616,71.42226,,,,,,,,Школа Баймухамбета Косшыгулова для мусульманской молодёжи — памятник архитектуры конца XIX — начала XX века в Астане. Памятник истории и культуры местного значения.,wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q97167320
 osm:way/1449322340,Электронды көліктер,attraction,51.132724,71.404431,,,,,,,,Достопримечательность.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1449322340
@@ -46,7 +47,6 @@ osm:way/1449322338,Ұшатын автобус,attraction,51.132469,71.40475,,,,
 osm:node/2826164570,"""Альфишави"", БК FairPlay",bar,51.140427,71.483219,09:00-06:00,,True,,"проспект Бауыржана Момышулы, 16",,https://www.fairplay.kz/,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/2826164570
 osm:node/2826122423,"""Арена"", БК FairPlay.",bar,51.155541,71.500796,09:00-06:00,,True,,,,https://www.fairplay.kz/,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/2826122423
 osm:node/2826141568,"""Роут Рейс"", БК FairPlay",bar,51.162596,71.420128,09:00-06:00,,True,,,,https://www.fairplay.kz/,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/2826141568
-osm:node/14316436201,Atomic,bar,51.13054,71.397299,Mo-Su 19:00-03:00,,True,,"улица Абикена Бектурова, 1/2",,,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14316436201
 osm:node/4199896989,Avtor,bar,51.128084,71.43654,24/7,,True,24_7,,,,Бар. Работает круглосуточно.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4199896989
 osm:node/5890511000,Billiards,bar,51.165331,71.440116,,,True,,,,,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5890511000
 osm:node/10170592263,Bla Bla Bar,bar,51.122452,71.428688,,,True,,,,,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/10170592263
@@ -79,7 +79,6 @@ osm:node/4290625693,Line Brew,bar,51.163612,71.41601,,,True,,,,,Бар.,tags,,Fa
 osm:node/12973408574,Lopata,bar,51.163697,71.412484,,no,True,,,,,Бар. На коляске недоступно.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12973408574
 osm:node/10798945978,Malena,bar,51.127979,71.461449,"Mo-We 15:00-01:00, Th 15:00-02:00, Fr-Sa 17:00-02:00, Su 17:00-01:00",,True,,,+7 777 715 9977,https://goodproject.kz/,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/10798945978
 osm:node/1198117093,Mega,bar,51.145137,71.413378,,,True,,,,,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/1198117093
-osm:node/14201388401,Overhead,bar,51.147905,71.387985,Mo-Su 18:00-02:00,,True,,"Коргалжинское шоссе, 13/1",+77754982987,,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14201388401
 osm:node/6404747238,Ozen,bar,51.125008,71.431906,,,True,,,,,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/6404747238
 osm:node/5918094722,Pilosso,bar,51.132993,71.460116,,,True,,,,,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5918094722
 osm:node/11898885270,REPUBLICA,bar,51.11636,71.428289,,,True,,,,,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/11898885270
@@ -109,6 +108,7 @@ osm:node/3421255007,Кабачок,bar,51.135851,71.368456,,,True,,,,,Бар.,ta
 osm:node/5913515786,Канистра,bar,51.146638,71.471539,Mo-Su 11:00-02:00,,True,,,,,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5913515786
 osm:node/4955087262,Караоке бар Сан ремо,bar,51.149108,71.459198,,,True,,,,,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4955087262
 osm:node/2826156184,"Кафе ""Сагжан"", БК FairPlay",bar,51.161917,71.463558,09:00-06:00,,True,,,,https://www.fairplay.kz/,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/2826156184
+osm:node/4938765560,Кега Музик бар,bar,51.158569,71.439022,,,True,,,,,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4938765560
 osm:node/4928350073,Клава давай,bar,51.185286,71.416366,,,True,,,,,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4928350073
 osm:node/2826184438,Лигалайф,bar,51.129652,71.433972,09:00-06:00,,True,,,,https://www.fairplay.kz/,Бар.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/2826184438
 osm:node/6176049985,Матильда,bar,51.161716,71.455465,Mo-Su 14:00-01:00,,True,wifi,,+77789804554,https://instagram.com/matilda_bar_mag_piva,Бар. Китайская кухня. Есть Wi-Fi.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/6176049985
@@ -167,7 +167,6 @@ osm:node/12604396624,Blackбери,cafe,51.131821,71.386741,,,True,coffee,,,,К�
 osm:node/12744521222,Boba,cafe,51.163775,71.417052,Mo-Su 11:00-22:00,yes,True,,,,,Кафе. Бабл-ти. Доступно на коляске.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12744521222
 osm:node/12973350281,Bon coffee,cafe,51.154695,71.425284,,no,True,coffee,,,,Кафе. Кофейня. На коляске недоступно.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12973350281
 osm:node/4717834695,Booblic,cafe,51.138812,71.476913,Mo-Su 09:00-00:00,,True,wifi,,87172351143,http://www.booblic.kz,Кафе. Китайская кухня. Есть Wi-Fi.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4717834695
-osm:node/14270648501,Book Cafe,cafe,51.147148,71.383136,Mo-Su 09:00-23:00,,True,,"улица Максута Нарикбаева, 22",+77078570087,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14270648501
 osm:node/8121843217,Boom Boom Room,cafe,51.104215,71.427943,Mo-Su 10:00-23:00,,True,coffee;wifi,,+77080581111,,"Кафе. Завтраки, бургеры, торты, кофейня. Есть Wi-Fi.",tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/8121843217
 osm:node/5936676246,Borough,cafe,51.134254,71.436492,Mo-Su 12:30-23:00,,True,,улица Сарайшык,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5936676246
 osm:node/13751850910,Bro Club,cafe,50.987259,71.360931,,,True,,"улица Айтеке би, 3а",,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13751850910
@@ -227,9 +226,6 @@ osm:node/12990081501,Discovery Coffee,cafe,51.09064,71.426037,,,True,coffee,"Man
 osm:node/12095556432,Dodo pizza,cafe,51.175279,71.409891,Mo-Su 09:00-24:00,yes,True,,,,,Кафе. Доступно на коляске.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12095556432
 osm:node/13779471478,Dream food,cafe,50.986266,71.36039,,,True,,"улица Толе би, 2Б",,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13779471478
 osm:node/11783576043,Drinkit,cafe,51.100845,71.417811,Mo-Su 08:00-22:00,,True,coffee;wifi,"Улица Бухар жырау, 28Б",,https://drinkit.ru/,Кафе. Кофейня. Есть Wi-Fi.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/11783576043
-osm:node/14275682079,Drinkit,cafe,51.089076,71.40609,Mo-Su 08:00-22:00,,True,coffee;wifi,"Қабанбай Батыр даңғылы, 62",,https://drinkit.ru/,Кафе. Кофейня. Есть Wi-Fi.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14275682079
-osm:node/14089441241,Drinkit,cafe,51.118533,71.460603,,,True,coffee,,,,Кафе. Кофейня.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14089441241
-osm:node/14100100182,Drinkit,cafe,51.130288,71.429011,,,True,coffee;wifi,,,,Кафе. Кофейня. Есть Wi-Fi.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14100100182
 osm:node/12095489139,Durum,cafe,51.179379,71.409653,Mo-Su 11:00-24:00,yes,True,,,,,Кафе. Доступно на коляске.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12095489139
 osm:node/12896623405,Durum,cafe,51.167479,71.408862,,limited,True,,,,,Кафе. Частично доступно на коляске.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12896623405
 osm:node/5074875221,Espresso Bar,cafe,51.16331,71.42556,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5074875221
@@ -273,7 +269,7 @@ osm:node/12123366034,Lenger Coffee,cafe,51.176224,71.419031,,,True,coffee,,,,К�
 osm:node/13448013130,Loft Park,cafe,51.139242,71.408726,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13448013130
 osm:way/1430321976,Luna Coffee,cafe,51.140956,71.464555,,,True,coffee,,,,Кафе. Кофейня.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1430321976
 osm:node/12876977238,Ma Famille French Cafe,cafe,51.164303,71.420022,,,True,outdoor_seating,,,,Кафе. Летняя веранда.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12876977238
-osm:node/13858040201,Master Coffee,cafe,51.129966,71.437674,Mo-Fr 07:15-23:00; Sa-Su 08:15-00:00,,True,coffee;outdoor_seating,"Қонаев көшесі, 35",+7 702 249 41 13,mastercoffee.kz,Кафе. Летняя веранда.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13858040201
+osm:node/13858040201,Master Coffee,cafe,51.129966,71.437674,Mo-Fr 07:15-23:00; Sa-Su 08:15-00:00,,True,coffee;outdoor_seating,"Қонаев көшесі, 35",+77022494113,mastercoffee.kz,Кафе. Летняя веранда.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13858040201
 osm:node/12744521223,Master Coffee,cafe,51.163667,71.417085,"Mo-Fr 07:14-23:00; Sa,Su,PH 08:14-23:00",yes,True,coffee,,,,Кафе. Кофейня. Доступно на коляске.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12744521223
 osm:node/12973341169,Master Coffee,cafe,51.14586,71.424648,,,True,coffee;outdoor_seating,,,,Кафе. Кофейня. Летняя веранда.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12973341169
 osm:node/12917112808,Master Coffee,cafe,51.139447,71.389366,"Mo-Sa 07:14-24:00, Su,PH 08:14-01:00",,True,coffee,,,,Кафе. Кофейня.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12917112808
@@ -289,8 +285,6 @@ osm:node/12135824881,Moment coffee,cafe,51.161397,71.418068,,,True,coffee;outdoo
 osm:node/6917135252,Mr. Brown,cafe,51.181024,71.433277,,,True,,"Ықылас Дүкенұлы көшесі, 31",,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/6917135252
 osm:node/12041597369,MÖKKi,cafe,51.125125,71.431813,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12041597369
 osm:node/12733075278,Nami Coffee,cafe,51.172456,71.396815,,,True,coffee,,,,Кафе. Кофейня.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12733075278
-osm:node/14104582301,Noble,cafe,51.078668,71.423074,Mo-Fr 09:00-22:00; Sa-Su 10:00-22:00,,True,coffee,"Мәңгілік Ел даңғылы, 66/1",,,"Кафе. Завтраки, кофейня.",tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14104582301
-osm:node/14270647501,Ogsushi,cafe,51.144234,71.382467,Mo-Su 11:00-00:00,,True,,"Әйтеке Би көшесі, 15",,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14270647501
 osm:node/12917102163,Okadzaki,cafe,51.138988,71.391292,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12917102163
 osm:node/13779471495,Osh,cafe,51.003991,71.381111,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13779471495
 osm:node/12917105845,Pablo Coffee Bar,cafe,51.138841,71.392598,,,True,coffee,,,,Кафе. Кофейня.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12917105845
@@ -298,7 +292,6 @@ osm:node/2826095151,Panda Lamian,cafe,51.168901,71.408424,09:00-06:00,yes,True,,
 osm:node/5920221628,Pchelkin Good Food,cafe,51.144266,71.428432,00:00-23:59,,True,wifi,"Нұртас Оңдасынов көшесі, 13",,,Кафе. Бургеры. Есть Wi-Fi.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5920221628
 osm:node/12135832778,PizBurg,cafe,51.157357,71.419457,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12135832778
 osm:node/11131442512,Q-cafe,cafe,51.126659,71.401486,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/11131442512
-osm:node/14089471172,Qaganat,cafe,51.127775,71.422767,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14089471172
 osm:way/1499557515,Qazan Food,cafe,50.99399,71.369598,,,True,,"улица Республики, 34",,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1499557515
 osm:node/12095545748,Qazaq coffee,cafe,51.168727,71.404715,,,True,coffee,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12095545748
 osm:node/1843876259,Rafe,cafe,51.127986,71.437234,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/1843876259
@@ -312,7 +305,6 @@ osm:node/12917060979,SQ Plov,cafe,51.137369,71.402613,,,True,,,,,Кафе.,tags,
 osm:node/12135831824,Sazan,cafe,51.164004,71.417602,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12135831824
 osm:node/12747390104,Segafredo,cafe,51.162542,71.410878,,,True,coffee;takeaway,,,,Кафе. Кофейня. Можно взять с собой.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12747390104
 osm:node/12917095126,Shashlyk Pub,cafe,51.13732,71.402995,"Sa,Su 12:00-02:00",,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12917095126
-osm:node/14102594001,Sherbet,cafe,51.078411,71.424989,Mo-Su 07:00-22:00,,True,coffee,"Хусейн бен Талал көшесі, 30",,,"Кафе. Завтраки, кофейня.",tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14102594001
 osm:node/11978484035,Sitora,cafe,51.121188,71.235896,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/11978484035
 osm:node/12917088199,Slon coffee,cafe,51.152714,71.413271,,,True,coffee,,,,Кафе. Кофейня.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12917088199
 osm:node/12093480731,Soldi,cafe,51.18254,71.416321,,,True,outdoor_seating,,,,Кафе. Летняя веранда.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12093480731
@@ -342,7 +334,6 @@ osm:node/12896556565,Vanil' Coffee,cafe,51.173011,71.406682,,,True,coffee,,,,К�
 osm:node/10861996205,Veggie House,cafe,51.096442,71.409006,,,True,vegetarian,,,,Кафе. Есть вегетарианское меню.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/10861996205
 osm:way/1337739866,Vivamus,cafe,51.163924,71.439795,,,True,coffee,,,,Кафе. Кофейня.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1337739866
 osm:node/13448000429,Waffle,cafe,51.139583,71.410315,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13448000429
-osm:node/14107282622,Wafreli,cafe,51.154928,71.421648,12:00-01:00,,True,coffee;outdoor_seating,,+7 707 022 7037,,Кафе. Кофейня. Летняя веранда.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14107282622
 osm:node/12993941252,Wine cafe,cafe,51.14026,71.417102,,,True,outdoor_seating,,,,Кафе. Летняя веранда.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12993941252
 osm:way/1337736026,Zebra Coffee,cafe,51.163322,71.430806,24/7,,True,coffee;24_7,,,,Кафе. Кофейня. Работает круглосуточно.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1337736026
 osm:node/12973411739,Zebra Coffee,cafe,51.160186,71.428446,Mo-Su 08:00-24:00,yes,True,coffee;outdoor_seating,,,,"Кафе. Кофейня. Летняя веранда, доступно на коляске.",tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12973411739
@@ -366,7 +357,6 @@ osm:node/4933998228,Акжол,cafe,51.18952,71.339889,,,True,,,,,Кафе.,tags
 osm:node/2726984517,Акниет,cafe,51.163418,71.453663,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/2726984517
 osm:node/4937181488,Акыл,cafe,51.20448,71.41246,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4937181488
 osm:way/330380834,Алатау,cafe,51.178691,71.4336,,,True,,"Бөгенбай Батыр даңғылы, 67А",,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/330380834
-osm:node/14270647801,Алматы Лагман,cafe,51.145309,71.382404,Mo-Su 10:30-23:00,,True,,"улица Максута Нарикбаева, 9",,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14270647801
 osm:node/4934262639,Алтыбакан,cafe,51.182995,71.370192,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4934262639
 osm:node/4968234073,Ануар,cafe,51.158174,71.47432,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4968234073
 osm:node/5887349985,Аракс,cafe,51.143153,71.466085,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5887349985
@@ -448,7 +438,6 @@ osm:node/12094450075,Мюнхен,cafe,51.182584,71.408829,,no,True,,,,,Кафе
 osm:node/5890018987,Незнакомка,cafe,51.168938,71.412704,Mo-Su 12:00-00:00,no,True,,,,,Кафе. На коляске недоступно.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5890018987
 osm:node/2404774470,Нур,cafe,51.153923,71.489342,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/2404774470
 osm:way/501622720,Оазис,cafe,50.980313,71.355165,,,True,,"улица Республики, 12",,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/501622720
-osm:node/14248748801,Огонёк,cafe,51.158586,71.43918,Mo-Su 12:00-01:00,,True,,"улица Бараева, 16",,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14248748801
 osm:node/4207115191,Пекарня Мишеля,cafe,51.162014,71.4184,,,True,wifi,,,,Кафе. Французская кухня. Есть Wi-Fi.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4207115191
 osm:node/5749380586,Пельменная,cafe,51.160574,71.443706,,,True,,,,,Кафе.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5749380586
 osm:node/4163198590,Пицца Блюз,cafe,51.147936,71.470617,Mo-Su 09:00-22:00,,True,,,+7 7172 34 45 26;+7 747 134 4526,https://astana.pizza-blues.kz,Кафе. Пицца.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4163198590
@@ -506,6 +495,7 @@ osm:way/1449317673,Chaplin Cinemas,cinema,51.132632,71.402871,Mo-Su 10:00-02:00,
 osm:node/11568417269,Eurasia Cinema7,cinema,51.148579,71.474875,Mo-Su 10:00-00:00,,True,,,+7 707 602 26 01,https://eurasia-cinema7.kz/,Кинотеатр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/11568417269
 osm:node/4506675474,IMAX Кинопарк7,cinema,51.127805,71.425328,,,True,,,,,Кинотеатр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4506675474
 osm:node/12764573001,Kino Room,cinema,51.116656,71.430032,,,True,,"улица Туркестан, 4А",,,Кинотеатр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12764573001
+osm:node/11567699269,Kinopark,cinema,51.126882,71.430502,Mo-Su 10:00-00:00,,True,,,+7 775 612 40 60,https://www.kinopark.kz,Кинотеатр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/11567699269
 osm:node/2474931663,Арман 3D,cinema,51.128088,71.41244,Mo-Su 10:00-02:00,,True,,,+7 701 886 90 19,https://arman3d.kz/61,Кинотеатр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/2474931663
 osm:way/239954943,Арсенал,cinema,51.188179,71.411559,Mo-Su 10:00-00:00,,True,,"Ыбырай Алтынсарин көшесі, 4",+7 701 520 59 78,https://arsenal.kz/,Кинотеатр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/239954943
 osm:node/2196651872,Кинопарк,cinema,51.145304,71.414888,Mo-Su 10:00-00:00,,True,,,+7 701 870 70 01,https://www.kinopark.kz,Кинотеатр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/2196651872
@@ -519,7 +509,7 @@ osm:way/1424558972,Mereke Park,garden,51.115884,71.401811,,,False,,,,,Сад.,ta
 osm:way/1470780026,Дубовая аллея,garden,51.135573,71.408849,,,False,,,,,Сад.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1470780026
 osm:way/1296051287,Корейский сад,garden,51.13842,71.436228,,,False,,,,,Сад.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1296051287
 osm:way/1470723968,Японский сад,garden,51.092136,71.399499,,,False,,,,,Сад.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1470723968
-wikidata:Q1072092,Алау,ice_rink,51.104722,71.405,,,,,,,,"Ледовый Дворец «Алау» — крытый конькобежный стадион в Астане, Казахстан. Спортивный комплекс, предназначенный для организации соревнований по конькобежному спорту и организации тренировок по мини-хоккею с мячом, хоккею с шайбой, шорт-треку, кёрлингу, фигурному катанию.",wikipedia,226,False,Wikidata,https://www.wikidata.org/wiki/Q1072092
+wikidata:Q1072092,Алау,ice_rink,51.104722,71.405,,,,,,,,"Ледовый Дворец «Алау» — крытый конькобежный стадион в Астане, Казахстан. Спортивный комплекс, предназначенный для организации соревнований по конькобежному спорту и организации тренировок по мини-хоккею с мячом, хоккею с шайбой, шорт-треку, кёрлингу, фигурному катанию.",wikipedia,204,False,Wikidata,https://www.wikidata.org/wiki/Q1072092
 osm:way/460048101,Ледовая арена,ice_rink,51.110307,71.405655,Mo-Fr 09:00-18:00,,True,,"Қабанбай Батыр даңғылы, 45А/1",,,Каток.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/460048101
 osm:node/12125736551,Балалар кітапханасы,library,51.183364,71.408221,Su-Fr 09:00-18:00; Sa off,yes,True,,,,,Библиотека. Доступно на коляске.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12125736551
 osm:node/5936817288,Библиотека,library,51.148234,71.465136,"Su, Tu-Fr 11:00-19:00",,True,,,,,Библиотека.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5936817288
@@ -529,19 +519,19 @@ osm:node/5913515789,Детская библиотека,library,51.151609,71.467
 osm:way/230358855,Национальная академическая библиотека Республики Казахстан,library,51.127215,71.427151,,,True,,"Достық көшесі, 11",,,"«Национальная академическая библиотека Республики Казахстан» в городе Астана была создана постановлением Правительства РК от 23 апреля 2004 года за № 461. Главная цель - дальнейшее развитие информационной, образовательной и культурно-просветительной инфраструктуры столицы.",wikipedia,,False,OpenStreetMap,https://www.openstreetmap.org/way/230358855
 osm:node/4938765522,Техническая библиотека,library,51.177656,71.410267,"Mo-Fr 09:00-18:00; Fr,Sa off",yes,True,,,,,Библиотека. Доступно на коляске.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4938765522
 osm:way/504774632,Центральная городская библиотека имени Мухтара Ауэзова,library,51.159439,71.470853,,,True,,"Абылай Хан даңғылы, 4/1",,,Библиотека.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/504774632
-osm:way/762780007,Abu Dhabi Plaza,mall,51.121972,71.427932,Mo-Su 10:00-22:00,,True,,"Сығанақ көшесі, 60/5",+7 7172 621616,https://abudhabiplaza.info/,«Абу-Даби Плаза» — многофункциональный комплекс в Астане.,wikipedia,2349,False,OpenStreetMap,https://www.openstreetmap.org/way/762780007
+osm:way/762780007,Abu Dhabi Plaza,mall,51.121972,71.427932,Mo-Su 10:00-22:00,,True,,"Сығанақ көшесі, 60/5",+7 7172 621616,https://abudhabiplaza.info/,«Абу-Даби Плаза» — многофункциональный комплекс в Астане.,wikipedia,2291,False,OpenStreetMap,https://www.openstreetmap.org/way/762780007
 osm:way/240502747,Astana Mall,mall,51.140289,71.466001,Mo-Su 10:00-22:00,,True,,"Тәуелсіздік даңғылы, 34",,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/240502747
 osm:way/242016673,Central Market,mall,51.19532,71.466661,,,True,,"шоссе Алаш, 15/1",+7‒707‒913‒00‒00,https://www.centralmarket.kz,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/242016673
-osm:way/1390487910,Damu Mall,mall,51.115559,71.492231,,,True,,"Жұмекен Нәжімеденов көшесі, 26",,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1390487910
+osm:way/1390487910,Damu Mall,mall,51.115643,71.492224,,,True,,"Жұмекен Нәжімеденов көшесі, 26",,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1390487910
 osm:way/491522670,Festival Avenue,mall,51.128178,71.407387,,,True,,"Достық көшесі, 4",,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/491522670
 osm:way/264403130,Flowerhub,mall,51.175984,71.405572,,yes,True,,"Бөгенбай Батыр даңғылы, 29",,,Торговый центр. Доступно на коляске.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/264403130
 osm:node/10570377881,Green Mall,mall,51.1303,71.390049,,,True,,"Сығанақ көшесі, 17П",,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/10570377881
-osm:way/1390487360,Jibek Joly,mall,51.114797,71.526894,,,True,,Ахмет Байтұрсынұлы көшесі,,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1390487360
+osm:way/1390487360,Jibek Joly,mall,51.114805,71.526949,,,True,,Ахмет Байтұрсынұлы көшесі,,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1390487360
 osm:way/242373803,KFC,mall,51.153617,71.486894,,,True,,"Абылай Хан даңғылы, 38",,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/242373803
 osm:way/1355004722,Koktal,mall,51.181203,71.378999,Mo-Su 10:00-22:00,,True,,"проспект Нургисы Тлендиева, 12а",+7‒771‒142‒77‒92,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1355004722
 osm:way/499328514,Mega Silk Way,mall,51.08909,71.40733,Mo-Su 10:00-22:00,,True,,"Қабанбай Батыр даңғылы, 62",7010,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/499328514
 osm:node/471601228,Reebok Adidas discount center,mall,51.173868,71.434832,,,True,,,,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/471601228
-osm:way/915690898,Sauran,mall,51.11836,71.416145,,,True,,"Алматы көшесі, 3",,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/915690898
+osm:way/915690898,Sauran,mall,51.11839,71.416088,,,True,,"Алматы көшесі, 3",,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/915690898
 osm:way/1179903477,Tumar,mall,51.13266,71.366544,,,True,,"улица Сыганак, 1Б",,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1179903477
 osm:way/239713764,Азия Парк,mall,51.128078,71.411682,,,True,,"Қабанбай Батыр даңғылы, 21",,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/239713764
 osm:way/241248642,Арай,mall,51.154296,71.492304,09:00-21:00,,True,,"Абылай Хан даңғылы, 41/3",,,Торговый центр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/241248642
@@ -584,13 +574,14 @@ osm:node/13088473063,"""Астана Жұлдызы"" Ескерткіші",monu
 osm:node/13518941852,17 воинам Внутренних войск МВД РК,monument,51.153921,71.458412,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13518941852
 osm:node/10860197906,Beatles Statue,monument,51.162396,71.42372,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/10860197906
 osm:way/1490038325,Welcome to Astana,monument,51.059712,71.413699,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1490038325
+osm:node/4958412863,Zur Sultan,monument,51.131818,71.407718,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4958412863
 osm:node/3743119878,А. Кунанбайулы,monument,51.167915,71.420358,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/3743119878
 osm:node/560695842,А. С. Пушкину,monument,51.159591,71.469872,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/560695842
 osm:node/4109068594,"Айтеке-би, Казыбек-би и Толе-би",monument,51.16953,71.420805,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4109068594
 osm:node/3197090967,Алие Молдагуловой,monument,51.185682,71.409167,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/3197090967
 osm:node/12893538292,Аскару Забикулину,monument,51.116732,71.405785,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12893538292
 osm:node/13900933375,Астана Арена,monument,51.112195,71.533027,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13900933375
-osm:way/230401645,Байтерек,monument,51.128288,71.430455,,,True,,"Нұржол желек жолы, 14",,,«Байтерек» — монумент и смотровая башня в столице Казахстана — Астане. Монумент был построен как символ переноса столицы Казахстана в 1997 году. Входит в список памятников истории и культуры местного значения Астаны.,wikipedia,5839,False,OpenStreetMap,https://www.openstreetmap.org/way/230401645
+osm:way/230401645,Байтерек,monument,51.128284,71.430515,,,True,,"Нұржол желек жолы, 14",,,«Байтерек» — монумент и смотровая башня в столице Казахстана — Астане. Монумент был построен как символ переноса столицы Казахстана в 1997 году. Входит в список памятников истории и культуры местного значения Астаны.,wikipedia,5559,False,OpenStreetMap,https://www.openstreetmap.org/way/230401645
 osm:node/455447665,Бауыржану Момышулы,monument,51.134595,71.459662,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/455447665
 osm:way/734476104,Буран,monument,51.077782,71.385766,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/734476104
 osm:node/455447676,Жамбыл,monument,51.15139,71.445459,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/455447676
@@ -621,17 +612,15 @@ osm:node/4476881592,Прокат,monument,51.191274,71.44661,,,False,,,,,Пам�
 osm:node/5918121388,Ракымжан Кошкарбаев,monument,51.129851,71.459074,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5918121388
 osm:way/215529755,Родина-Мать,monument,51.153449,71.457768,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/215529755
 osm:node/2349679958,С. Сейфуллину,monument,51.171541,71.423967,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/2349679958
-osm:node/4958412863,Счастье мое,monument,51.131789,71.40811,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4958412863
-osm:way/549307755,Триумфальная арка Мангилик Ел,monument,51.104303,71.430084,,,True,,,,,"Mäñgılık El is a 20-meter-tall triumphal arch located in Astana, Kazakhstan. The monument was inaugurated on 16 December 2011, marking the 20th anniversary of Kazakhstan’s independence. It was initiated by the country’s first president, Nursultan Nazarbayev.",wikipedia,177,False,OpenStreetMap,https://www.openstreetmap.org/way/549307755
+osm:way/549307755,Триумфальная арка Мангилик Ел,monument,51.104303,71.430084,,,True,,,,,"Mäñgılık El is a 20-meter-tall triumphal arch located in Astana, Kazakhstan. The monument was inaugurated on 16 December 2011, marking the 20th anniversary of Kazakhstan’s independence. It was initiated by the country’s first president, Nursultan Nazarbayev.",wikipedia,155,False,OpenStreetMap,https://www.openstreetmap.org/way/549307755
 osm:node/13340050452,Хатико,monument,51.136993,71.402794,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13340050452
 osm:node/13397184827,Юнус Эмре,monument,51.151884,71.430354,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13397184827
-osm:node/2681623412,Қазақ елі,monument,51.12211,71.469881,,,False,,,,,"«Казак ели» — памятник культуры и архитектуры, расположенный на площади Независимости в городе Астана. Монумент был открыт 6 июля 2008 года. 20 октября 2009 года состоялось открытие дополненного архитектурно-скульптурного комплекса. Авторами памятника являются Сембигали Смагулов.",wikipedia,,False,OpenStreetMap,https://www.openstreetmap.org/node/2681623412
+osm:node/2681623412,Қазақ елі,monument,51.12211,71.469881,,,False,,,,,"«Казак ели» — памятник культуры и архитектуры, расположенный на площади Независимости в городе Астана. Монумент был открыт 6 июля 2008 года. 20 октября 2009 года состоялось открытие дополненного архитектурно-скульптурного комплекса. Авторами памятника являются Сембигали Смагулов.",wikipedia,336,False,OpenStreetMap,https://www.openstreetmap.org/node/2681623412
 osm:node/5878503586,Қазақ еліне мың алғыс,monument,51.105121,71.424247,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5878503586
 osm:node/13340040666,Қобызшы,monument,51.134753,71.410076,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13340040666
-osm:node/14080048397,Әл-Фараби,monument,51.148601,71.469909,,,False,,,,,Памятник.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14080048397
-wikidata:Q85787940,National Military-Patriotic Center of the Armed Forces of Kazakhstan,museum,51.155917,71.431528,,,True,,,,,The National Military-Patriotic Center of the Armed Forces of Kazakhstan is a museum of the Armed Forces of Kazakhstan.,wikipedia,85,False,Wikidata,https://www.wikidata.org/wiki/Q85787940
+wikidata:Q85787940,National Military-Patriotic Center of the Armed Forces of Kazakhstan,museum,51.155917,71.431528,,,True,,,,,The National Military-Patriotic Center of the Armed Forces of Kazakhstan is a museum of the Armed Forces of Kazakhstan.,wikipedia,78,False,Wikidata,https://www.wikidata.org/wiki/Q85787940
 osm:way/240391776,Государственный военно-исторический музей,museum,51.155929,71.431298,,,True,,"Республика даңғылы, 2",,,Исторический музей.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/240391776
-wikidata:Q4146879,Государственный музей золота и драгоценных металлов,museum,51.157,71.4313,,,True,,,,,Государственный музей золота и драгоценных металлов – музей ювелирного искусства в городе Астана. Государственный музей золота и драгоценных металлов был основан в 1990 году в Алма-Ате.,wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q4146879
+wikidata:Q4146879,Государственный музей золота и драгоценных металлов,museum,51.157,71.4313,,,True,,,,,Государственный музей золота и драгоценных металлов – музей ювелирного искусства в городе Астана. Государственный музей золота и драгоценных металлов был основан в 1990 году в Алма-Ате.,wikipedia,52,False,Wikidata,https://www.wikidata.org/wiki/Q4146879
 osm:way/240376692,Музей Сакена Сейфуллина,museum,51.171483,71.423592,,,True,,"Мұхтар Әуезов көшесі, 20",,,Музей.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/240376692
 osm:node/13948916190,Музей истории железных дорог Казахстана,museum,51.112286,71.531688,,,True,,Мұхамеджан Тынышбайұлы көшесі,,,Исторический музей.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13948916190
 osm:way/51431624,Музей первого президента РК Н. А. Назарбаева,museum,51.166713,71.419032,,,True,,"Бейбітшілік көшесі, 11",,,"Музей Первого Президента Республики Казахстан — музей в Астане, посвящённый Первому Президенту Республики Казахстан Нурсултану Назарбаеву.",wikipedia,,False,OpenStreetMap,https://www.openstreetmap.org/way/51431624
@@ -641,22 +630,23 @@ osm:way/1460700597,Этно-мемориальный комплекс Карта
 osm:node/5913715461,Fusion,nightclub,51.142434,71.466671,Fr-Su 23:00-5:00,,True,,,,,Ночной клуб.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5913715461
 osm:way/240391710,Koko Bar,nightclub,51.163672,71.431555,,,True,,"Амангелді Иманов көшесі, 5",,,Ночной клуб.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/240391710
 osm:node/10583824445,Забери меня,nightclub,51.131069,71.415392,,,True,,"Қабанбай Батыр даңғылы, 32",,,Ночной клуб.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/10583824445
+osm:way/1450732938,Greenline,park,51.135854,71.382193,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1450732938
+osm:way/1534678435,Greenline,park,51.136677,71.376993,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1534678435
 osm:way/1467797207,NU Park,park,51.08727,71.399439,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1467797207
-osm:relation/22068929,Аллея GreenLine,park,51.133538,71.397571,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/relation/22068929
-osm:relation/22068930,Аллея GreenLine,park,51.135185,71.387033,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/relation/22068930
 osm:way/1456208624,Аллея мира и согласия,park,51.093812,71.41695,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1456208624
-osm:way/1196402246,Ботанический сад,park,51.106165,71.416571,,,False,,,+7 707 7051661,https://www.astanabotsad.kz/,"Астанинский ботанический сад — ботанический сад города Астана, находится в Есильском районе, в центральной части левобережья Ишима. Строительство сада началось в 2012 году, а открытие состоялось 2 июля 2018 года, приуроченное к 20-летию столицы Казахстана. Сад является филиалом Главного Ботанического сада в Алма-Ате.",wikipedia,262,False,OpenStreetMap,https://www.openstreetmap.org/way/1196402246
+osm:way/1196402246,Ботанический сад,park,51.106165,71.416571,,,False,,,+7 707 7051661,https://www.astanabotsad.kz/,"Астанинский ботанический сад — ботанический сад города Астана, находится в Есильском районе, в центральной части левобережья Ишима. Строительство сада началось в 2012 году, а открытие состоялось 2 июля 2018 года, приуроченное к 20-летию столицы Казахстана. Сад является филиалом Главного Ботанического сада в Алма-Ате.",wikipedia,229,False,OpenStreetMap,https://www.openstreetmap.org/way/1196402246
 osm:way/607452625,Бухарест,park,51.129501,71.394162,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/607452625
+osm:relation/3466339,Круглая площадь,park,51.13078,71.414515,,,False,,,,,"Круглая площадь — городская площадь, одна из основных достопримечательностей в столице Казахстана, находится в самом центре Астаны, в окружении уникальных архитектурных объектов, скульптурных композиций и цветочных аллей.",wikipedia,,False,OpenStreetMap,https://www.openstreetmap.org/relation/3466339
 osm:way/734514013,Линейный парк,park,51.118568,71.426647,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/734514013
 osm:way/243041609,Парк Арай,park,51.133939,71.443752,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/243041609
 osm:relation/15957444,Парк Астана,park,51.154815,71.419569,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/relation/15957444
 osm:way/258173901,Парк Афганской войне,park,51.157565,71.476739,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/258173901
 osm:relation/16002498,Парк Жеруйык,park,51.145575,71.489961,,,False,,,,,"Парк Жеруйык — городской парк в Алматинском районе города Астаны, расположенный на пересечении проспекта Б. Момышулы и улицы М. Жумабаева.",wikipedia,,False,OpenStreetMap,https://www.openstreetmap.org/relation/16002498
-osm:way/69232075,Парк Жетысу,park,51.135989,71.43845,,,False,,,,,"Жетысу, бывший парк Арай — парк в Есильском районе Астаны. Реконструирован в 2018 году. Название с казахского переводится как «Семиречье». Парк с юга ограничен улицей Сарайшык, с востока рекой Ишим, с запада и севера микрорайоном Чубары.",wikipedia,,False,OpenStreetMap,https://www.openstreetmap.org/way/69232075
+osm:way/69232075,Парк Жетысу,park,51.135989,71.43845,,,False,,,,,"Жетысу, бывший парк Арай — парк в Есильском районе Астаны. Реконструирован в 2018 году. Название с казахского переводится как «Семиречье». Парк с юга ограничен улицей Сарайшык, с востока рекой Ишим, с запада и севера микрорайоном Чубары.",wikipedia,85,False,OpenStreetMap,https://www.openstreetmap.org/way/69232075
 osm:way/499764844,Парк Журналистов,park,51.167307,71.452549,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/499764844
 osm:way/885788801,Парк Коктал,park,51.17383,71.349941,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/885788801
 osm:way/258158810,Парк Пушкинский,park,51.159484,71.46914,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/258158810
-osm:way/1424109192,Парк Самал,park,51.102041,71.445854,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1424109192
+osm:way/1424109192,Парк Самал,park,51.102021,71.445746,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1424109192
 osm:way/37884583,Парк влюбленных,park,51.131492,71.40921,,,False,,,,,"Парк влюблённых или Парк молодежи — городской парк в Астане, Казахстан. Он был открыт 6 июля 2005 года на праздновании Дня столицы. Парк расположен сразу за штаб-квартирой «КазМунайГаз», между площадью Донгелек и напротив Хан Шатыр.",wikipedia,,False,OpenStreetMap,https://www.openstreetmap.org/way/37884583
 osm:way/37883865,Парк защитников Отечества,park,51.154226,71.460431,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/37883865
 osm:way/112456426,Парк имени Бауыржана Момышулы,park,51.132523,71.456911,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/112456426
@@ -668,9 +658,7 @@ osm:way/499634275,Рeзиденция НАН,park,51.113783,71.662116,,,False,,,
 osm:way/556574284,"Сад ""Чистый ручей""",park,51.13515,71.465665,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/556574284
 osm:way/30637500,Сквер,park,51.176588,71.415685,,,False,,"Бөгенбай Батыр даңғылы, 43",,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/30637500
 osm:way/258363087,Сквер,park,51.1829,71.421085,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/258363087
-osm:way/684507357,Сквер,park,51.124903,71.59639,24/7,,False,24_7,улица Мереке,,,Парк. Работает круглосуточно.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/684507357
 osm:way/1337323107,Сквер,park,51.165088,71.431259,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1337323107
-osm:way/230358854,Сквер,park,51.127997,71.42357,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/230358854
 osm:way/500220321,Сквер,park,51.169205,71.427783,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/500220321
 osm:way/609150414,Сквер,park,51.16373,71.439972,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/609150414
 osm:way/623839035,Сквер,park,51.162566,71.440832,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/623839035
@@ -682,10 +670,10 @@ osm:way/1337323106,Сквер,park,51.16545,71.430268,,,False,,,,,Парк.,tags
 osm:way/1338847178,Сквер,park,51.166352,71.432844,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1338847178
 osm:way/1339448504,Сквер,park,51.162646,71.440518,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1339448504
 osm:way/1340552842,Сквер,park,51.162916,71.414499,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1340552842
-osm:relation/21793258,Сквер,park,51.096395,71.403109,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/relation/21793258
 osm:way/68678495,Сквер,park,51.143965,71.442723,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/68678495
 osm:way/113021079,Сквер,park,51.150658,71.495087,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/113021079
 osm:way/113021085,Сквер,park,51.149878,71.497146,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/113021085
+osm:way/230358854,Сквер,park,51.12797,71.423631,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/230358854
 osm:way/243780989,Сквер,park,51.195323,71.40721,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/243780989
 osm:way/243930491,Сквер,park,51.142195,71.50029,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/243930491
 osm:way/243930492,Сквер,park,51.143373,71.499273,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/243930492
@@ -731,7 +719,7 @@ osm:way/507913668,Сквер,park,51.117813,71.642534,,,False,,,,,Парк.,tags
 osm:way/507927571,Сквер,park,51.111834,71.651294,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/507927571
 osm:way/508761545,Сквер,park,51.117436,71.454829,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/508761545
 osm:way/508761571,Сквер,park,51.114434,71.458235,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/508761571
-osm:way/508761726,Сквер,park,51.106134,71.470085,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/508761726
+osm:way/508761726,Сквер,park,51.106134,71.470073,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/508761726
 osm:way/509262352,Сквер,park,51.154946,71.470585,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/509262352
 osm:way/519429425,Сквер,park,51.10447,71.482432,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/519429425
 osm:way/524180479,Сквер,park,51.155401,71.439301,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/524180479
@@ -758,16 +746,17 @@ osm:way/1180591110,Сквер,park,51.147728,71.559792,,,False,,,,,Парк.,tag
 osm:way/1204592699,Сквер,park,51.098035,71.428604,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1204592699
 osm:way/1227982089,Сквер,park,51.119095,71.479326,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1227982089
 osm:way/1290259155,Сквер,park,51.125034,71.506633,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1290259155
+osm:way/1422767686,Сквер,park,51.131829,71.41461,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1422767686
 osm:way/1459874428,Сквер,park,51.084137,71.394286,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1459874428
-osm:way/1571661597,Сквер,park,51.126413,71.403373,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1571661597
 osm:way/765450049,Сквер Акжайык,park,51.174673,71.412321,24/7,,False,24_7,,,,Парк. Работает круглосуточно.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/765450049
 osm:way/1428964223,Сквер Дворца Жастар,park,51.170326,71.426944,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1428964223
 osm:way/1526900307,Сквер Жагалау,park,51.133034,71.363294,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1526900307
 osm:way/1428966977,Сквер Музея первого президента,park,51.166518,71.417659,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1428966977
+osm:way/684507357,Сквер для детей,park,51.124903,71.59639,24/7,,False,24_7,улица Мереке,,,Парк. Работает круглосуточно.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/684507357
 osm:way/262166875,Сквер шахматистов,park,51.164854,71.426554,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/262166875
-osm:way/1363058986,Триатлон парк,park,51.135277,71.449778,,,False,,,,,"Триатлон парк Астана — городской парк в Астане который используется как зона отдыха для бега, катания на лыжах и езды на велосипеде. Парк открыли в июле 2016 года в качестве подарка к 18-летию столицы от крупнейшего строительного холдинга Казахстана Bi Group.",wikipedia,,False,OpenStreetMap,https://www.openstreetmap.org/way/1363058986
+osm:way/1363058986,Триатлон парк,park,51.135277,71.449769,,,False,,,,,"Триатлон парк Астана — городской парк в Астане который используется как зона отдыха для бега, катания на лыжах и езды на велосипеде. Парк открыли в июле 2016 года в качестве подарка к 18-летию столицы от крупнейшего строительного холдинга Казахстана Bi Group.",wikipedia,,False,OpenStreetMap,https://www.openstreetmap.org/way/1363058986
 osm:relation/3573848,Цветочный сад,park,51.166234,71.415326,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/relation/3573848
-osm:relation/21106880,аллея Кюйши,park,51.152209,71.490667,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/relation/21106880
+osm:relation/21106880,аллея Кюйши,park,51.152268,71.49067,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/relation/21106880
 osm:way/502046662,парк «Ататюрк»,park,51.152102,71.431587,,,False,,,,,Парк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/502046662
 osm:node/2691137163,Gymboree,playground,51.128925,71.422002,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/2691137163
 osm:way/684508280,Детская площадка,playground,51.124555,71.590214,24/7,,False,24_7,улица Колсай,,,Детская площадка. Работает круглосуточно.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/684508280
@@ -787,8 +776,6 @@ osm:node/5974619185,Детская площадка,playground,51.147135,71.4869
 osm:way/258211220,Детская площадка,playground,51.172971,71.427459,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/258211220
 osm:way/258215149,Детская площадка,playground,51.172219,71.427631,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/258215149
 osm:way/548481893,Детская площадка,playground,51.148556,71.481826,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/548481893
-osm:way/630878567,Детская площадка,playground,51.14918,71.385104,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/630878567
-osm:way/630878572,Детская площадка,playground,51.149295,71.38584,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/630878572
 osm:way/736769246,Детская площадка,playground,51.121499,71.396671,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/736769246
 osm:way/1105111360,Детская площадка,playground,51.086852,71.428597,,,True,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1105111360
 osm:way/1123382934,Детская площадка,playground,51.112188,71.462891,,,True,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1123382934
@@ -805,8 +792,6 @@ osm:way/1425752360,Детская площадка,playground,51.135517,71.37708
 osm:relation/19990578,Детская площадка,playground,51.126275,71.434702,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/relation/19990578
 osm:relation/20588234,Детская площадка,playground,51.118274,71.454904,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/relation/20588234
 osm:relation/21081841,Детская площадка,playground,51.110366,71.525116,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/relation/21081841
-osm:relation/21213420,Детская площадка,playground,51.128175,71.423368,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/relation/21213420
-osm:relation/21213421,Детская площадка,playground,51.12819,71.423955,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/relation/21213421
 osm:node/1765450408,Детская площадка,playground,51.205065,71.363277,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/1765450408
 osm:node/2638472198,Детская площадка,playground,51.187641,71.416146,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/2638472198
 osm:node/2638472257,Детская площадка,playground,51.188067,71.418293,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/2638472257
@@ -835,6 +820,8 @@ osm:node/10972819071,Детская площадка,playground,51.05979,71.4237
 osm:node/10972819134,Детская площадка,playground,51.060992,71.427965,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/10972819134
 osm:node/11904395671,Детская площадка,playground,51.121807,71.432028,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/11904395671
 osm:node/12853525201,Детская площадка,playground,51.111964,71.443996,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12853525201
+osm:node/13308051627,Детская площадка,playground,51.128201,71.423946,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13308051627
+osm:node/13308051628,Детская площадка,playground,51.128275,71.423418,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13308051628
 osm:node/13333386406,Детская площадка,playground,51.132447,71.39839,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13333386406
 osm:node/13335403670,Детская площадка,playground,51.132845,71.3962,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13335403670
 osm:node/13335403671,Детская площадка,playground,51.132126,71.396065,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13335403671
@@ -848,7 +835,7 @@ osm:way/280954023,Детская площадка,playground,51.152835,71.505201
 osm:way/280954024,Детская площадка,playground,51.152488,71.507242,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/280954024
 osm:way/280954026,Детская площадка,playground,51.151481,71.50628,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/280954026
 osm:way/280954027,Детская площадка,playground,51.153348,71.505215,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/280954027
-osm:way/280954352,Детская площадка,playground,51.152038,71.50247,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/280954352
+osm:way/280954352,Детская площадка,playground,51.15199,71.502443,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/280954352
 osm:way/280956193,Детская площадка,playground,51.153301,71.497408,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/280956193
 osm:way/280956732,Детская площадка,playground,51.15267,71.506818,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/280956732
 osm:way/280956733,Детская площадка,playground,51.149083,71.503324,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/280956733
@@ -874,7 +861,7 @@ osm:way/548145934,Детская площадка,playground,51.134819,71.463943
 osm:way/548145936,Детская площадка,playground,51.134419,71.462735,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/548145936
 osm:way/605684660,Детская площадка,playground,51.136187,71.366243,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/605684660
 osm:way/605684661,Детская площадка,playground,51.136558,71.366951,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/605684661
-osm:way/605684669,Детская площадка,playground,51.130512,71.389961,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/605684669
+osm:way/605684669,Детская площадка,playground,51.130512,71.38996,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/605684669
 osm:way/606955635,Детская площадка,playground,51.14566,71.456398,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/606955635
 osm:way/607963090,Детская площадка,playground,51.090734,71.407539,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/607963090
 osm:way/607963091,Детская площадка,playground,51.09197,71.407987,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/607963091
@@ -888,6 +875,8 @@ osm:way/622586293,Детская площадка,playground,51.109947,71.417627
 osm:way/622637389,Детская площадка,playground,51.103466,71.428226,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/622637389
 osm:way/626404441,Детская площадка,playground,51.147317,71.478437,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/626404441
 osm:way/628842643,Детская площадка,playground,51.137213,71.438776,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/628842643
+osm:way/630878567,Детская площадка,playground,51.14918,71.385104,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/630878567
+osm:way/630878572,Детская площадка,playground,51.149295,71.38584,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/630878572
 osm:way/693661486,Детская площадка,playground,51.102536,71.414963,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/693661486
 osm:way/693661487,Детская площадка,playground,51.090345,71.426694,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/693661487
 osm:way/694207888,Детская площадка,playground,51.09002,71.425919,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/694207888
@@ -1004,8 +993,9 @@ osm:way/1461751890,Детская площадка,playground,51.109635,71.41922
 osm:way/1462229151,Детская площадка,playground,51.114277,71.430582,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1462229151
 osm:way/1462229153,Детская площадка,playground,51.114712,71.430051,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1462229153
 osm:way/1467734683,Детская площадка,playground,51.114102,71.416021,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1467734683
-osm:way/1467734734,Детская площадка,playground,51.109997,71.417186,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1467734734
+osm:way/1467734734,Детская площадка,playground,51.110003,71.417167,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1467734734
 osm:way/1467797214,Детская площадка,playground,51.120054,71.46081,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1467797214
+osm:way/1469689793,Детская площадка,playground,51.098954,71.388741,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1469689793
 osm:way/1488084865,Детская площадка,playground,51.131035,71.449906,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1488084865
 osm:way/1490038372,Детская площадка,playground,51.058813,71.421408,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1490038372
 osm:way/1490250447,Детская площадка,playground,51.131559,71.452249,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1490250447
@@ -1032,7 +1022,7 @@ osm:way/1513408215,Детская площадка,playground,51.093515,71.42748
 osm:way/1525461715,Детская площадка,playground,51.119676,71.42585,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1525461715
 osm:way/1525461721,Детская площадка,playground,51.117157,71.424987,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1525461721
 osm:way/1526017110,Детская площадка,playground,51.114683,71.401669,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1526017110
-osm:way/1526318022,Детская площадка,playground,51.102227,71.40523,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1526318022
+osm:way/1526318022,Детская площадка,playground,51.102249,71.405244,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1526318022
 osm:way/1526900361,Детская площадка,playground,51.129275,71.393508,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1526900361
 osm:way/1526900362,Детская площадка,playground,51.129193,71.393161,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1526900362
 osm:way/1526900363,Детская площадка,playground,51.129144,71.394657,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1526900363
@@ -1083,38 +1073,6 @@ osm:way/1539729990,Детская площадка,playground,51.145836,71.50740
 osm:way/1539960328,Детская площадка,playground,51.154841,71.509604,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1539960328
 osm:way/1539960339,Детская площадка,playground,51.155751,71.509443,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1539960339
 osm:way/1539960363,Детская площадка,playground,51.15696,71.511617,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1539960363
-osm:way/1546292254,Детская площадка,playground,51.101442,71.444935,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1546292254
-osm:way/1546292255,Детская площадка,playground,51.100956,71.446234,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1546292255
-osm:way/1547964125,Детская площадка,playground,51.040514,71.425847,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547964125
-osm:way/1547964126,Детская площадка,playground,51.040515,71.426033,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547964126
-osm:way/1547964127,Детская площадка,playground,51.040515,71.426217,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547964127
-osm:way/1547964128,Детская площадка,playground,51.040516,71.426402,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547964128
-osm:way/1547964129,Детская площадка,playground,51.040517,71.426775,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547964129
-osm:way/1547964130,Детская площадка,playground,51.040518,71.426962,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547964130
-osm:way/1547964131,Детская площадка,playground,51.040519,71.427149,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547964131
-osm:way/1547964132,Детская площадка,playground,51.041305,71.426194,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547964132
-osm:way/1547964133,Детская площадка,playground,51.041446,71.425852,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547964133
-osm:way/1547964134,Детская площадка,playground,51.04145,71.426192,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547964134
-osm:way/1547964135,Детская площадка,playground,51.041449,71.426535,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547964135
-osm:way/1547964136,Детская площадка,playground,51.041452,71.426837,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547964136
-osm:way/1547964137,Детская площадка,playground,51.041454,71.427135,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547964137
-osm:way/1547970493,Детская площадка,playground,51.040878,71.428547,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547970493
-osm:way/1547970495,Детская площадка,playground,51.0409,71.430284,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547970495
-osm:way/1547970509,Детская площадка,playground,51.042406,71.424276,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547970509
-osm:way/1547974606,Детская площадка,playground,51.007204,71.367847,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547974606
-osm:way/1547974607,Детская площадка,playground,51.007771,71.367848,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547974607
-osm:way/1547974608,Детская площадка,playground,51.008399,71.369965,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547974608
-osm:way/1547974609,Детская площадка,playground,51.006921,71.368677,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547974609
-osm:way/1547974610,Детская площадка,playground,51.00729,71.369852,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547974610
-osm:way/1547977299,Детская площадка,playground,50.997511,71.367641,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547977299
-osm:way/1547977300,Детская площадка,playground,50.997616,71.36772,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547977300
-osm:way/1547977301,Детская площадка,playground,50.997721,71.367799,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547977301
-osm:way/1547977302,Детская площадка,playground,50.997878,71.367914,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547977302
-osm:way/1547977303,Детская площадка,playground,50.997985,71.36799,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547977303
-osm:way/1547977304,Детская площадка,playground,50.998089,71.368065,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1547977304
-osm:way/1549054979,Детская площадка,playground,51.124042,71.411335,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1549054979
-osm:way/1551295022,Детская площадка,playground,51.141903,71.37004,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1551295022
-osm:way/1551778177,Детская площадка,playground,51.171508,71.369781,,,False,,,,,Детская площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1551778177
 osm:node/5907475816,AAA Resto Hall,restaurant,51.114239,71.502312,,,True,,,,,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5907475816
 osm:node/12917092385,Ariya,restaurant,51.138005,71.405541,,,True,,,,,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12917092385
 osm:node/13533633413,Asai Restaurant Astana,restaurant,51.129905,71.424491,Mo-Su 09:00-21:00,,True,,"Динмухамед Конаев, 8/1",7 771 439 9199,https://www.instagram.com/asai.restaurant/,Ресторан. Местная кухня.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13533633413
@@ -1129,6 +1087,7 @@ osm:node/13397061028,Coco,restaurant,51.089157,71.408703,Mo-Su 10:00-00:00,,True
 osm:node/4286102095,Coffee BOOM,restaurant,51.163885,71.416918,Mo-Su 08:00-24:00,limited,True,coffee,,,,Ресторан. Частично доступно на коляске.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4286102095
 osm:node/10171023213,Coffee Bus Expresso Luxury,restaurant,51.121774,71.427605,,,True,coffee,,,,Ресторан. Кофейня.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/10171023213
 osm:node/5425491574,Craft Burger,restaurant,51.129187,71.417445,,,True,,,,,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5425491574
+osm:node/5638132697,Damdes,restaurant,51.127677,71.406659,,,True,,,,https://damdes.kz/,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5638132697
 osm:node/5244167885,Dastarkhan,restaurant,51.120511,71.431528,24/7,,True,24_7,,,,Ресторан. Местная кухня. Работает круглосуточно.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5244167885
 osm:node/12973420129,Degirmen,restaurant,51.162999,71.427641,24/7,yes,True,outdoor_seating;24_7,,,,"Ресторан. Летняя веранда, работает круглосуточно, доступно на коляске.",tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12973420129
 osm:node/10064384673,Del Papa,restaurant,51.130478,71.415422,"Fr-Sa 11:00-01:00; Mo-Th,Su 11:00-24:00",,True,,,+7 771 722 8197,https://abr.kz/restaurant/del-papa,Ресторан. Итальянская кухня.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/10064384673
@@ -1146,7 +1105,6 @@ osm:node/13577080723,KAL'BI meat house,restaurant,51.135923,71.402928,Mo-Su 11:0
 osm:node/11927839069,KaRima,restaurant,51.108506,71.430814,,,True,,,,,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/11927839069
 osm:node/13448003016,Kim House,restaurant,51.137055,71.401354,,,True,,,,,Ресторан. Корейская кухня.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13448003016
 osm:node/10585538978,Kobyz Palace,restaurant,51.113823,71.42488,,,True,,,,,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/10585538978
-osm:node/14107301089,Korean House,restaurant,51.088371,71.409457,10:00-24:00,yes,True,,"ТРЦ MEGA Silk Way, Кабанбай батыр проспект, 62",+7 771 267 6702,https://www.instagram.com/korean_house_astana,Ресторан. Корейская кухня. Доступно на коляске.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14107301089
 osm:way/240909289,Korean House,restaurant,51.14191,71.409629,,,True,,"Тұран даңғылы, 23",,,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/240909289
 osm:node/12993917842,Kuzina,restaurant,51.140353,71.417247,,,True,,,,,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12993917842
 osm:node/13230417216,La Belle restaurant&terrace,restaurant,51.160312,71.414914,Mo-Su 12:00-02:00,,True,outdoor_seating,"Жеңіс даңғылы, 3",+77779992160,https://white.kz/,Ресторан. Европейская кухня. Летняя веранда.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/13230417216
@@ -1168,7 +1126,6 @@ osm:way/1449317875,Ozyurt,restaurant,51.132925,71.403263,,,True,,,,,Рестор
 osm:node/12336461573,Panda Lamian,restaurant,51.165928,71.439959,24/7,,True,24_7,,,,Ресторан. Китайская кухня. Работает круглосуточно.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12336461573
 osm:node/12293708058,Paul,restaurant,51.127714,71.424954,Mo-Su 09:00-22:00,,True,,,+7 700 965 3926,https://paul.kz/,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12293708058
 osm:node/12293708057,Paul,restaurant,51.088657,71.408584,Mo-Su 10:00-22:00,,True,,,+7 708 550 0309,https://paul.kz/,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/12293708057
-osm:node/14100100183,Peek-a-boo,restaurant,51.129328,71.428273,,,True,,,,,Ресторан. Азиатская кухня.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/14100100183
 osm:way/240909209,Pivovaroff,restaurant,51.139631,71.408486,,,True,,"Тұран даңғылы, 31",,,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/240909209
 osm:node/10171023215,Pivovaroff,restaurant,51.121613,71.42787,,,True,,,,,Ресторан. Французская кухня.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/10171023215
 osm:node/4246528694,Pivovaroff,restaurant,51.173889,71.419855,,,True,,,,,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4246528694
@@ -1236,7 +1193,7 @@ osm:node/5913428224,Жасмин,restaurant,51.142353,71.473776,,,True,,,,,Ре�
 osm:way/241226048,Жибек жолы,restaurant,51.169397,71.438394,12:00-02:00,,True,wifi,"Абай даңғылы, 46",+7 717 221 0507,,Ресторан. Есть Wi-Fi.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/241226048
 osm:node/5878515487,Жуссан,restaurant,51.1044,71.425363,,,True,,,,,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5878515487
 osm:node/5890156991,Избушка,restaurant,51.161794,71.418955,Mo-Su 08:00-00:00,,True,,,,,"Ресторан. Местная кухня, русская кухня.",tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/5890156991
-osm:node/3404172551,Кишлак,restaurant,51.130409,71.413503,12:00-2:00,,True,,,,https://kishlak.kz/astana,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/3404172551
+osm:node/3404172551,Кишлак,restaurant,51.13044,71.413586,12:00-2:00,,True,,,,https://kishlak.kz/astana,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/3404172551
 osm:node/798212552,Козерог,restaurant,51.179508,71.337238,,,True,,,,,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/798212552
 osm:node/453247476,Королевская охота,restaurant,51.147597,71.474982,,,True,,,,,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/453247476
 osm:node/4300813085,Корсар,restaurant,51.137967,71.469856,,,True,,,,,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4300813085
@@ -1290,14 +1247,14 @@ osm:node/4986871030,Шедевр Гарден,restaurant,51.133912,71.494402,,,T
 osm:node/4965763162,Юго-Восток,restaurant,51.152786,71.509468,,,True,,,,,Ресторан.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/4965763162
 osm:way/237347726,Якитория,restaurant,51.143096,71.410016,12:00-02:00,,True,takeaway,"Тұран даңғылы, 21",,,"Ресторан. Японская кухня, интернациональная кухня. Можно взять с собой.",tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/237347726
 osm:way/230409020,проспект Мәңгілік Ел,restaurant,51.118264,71.436526,10:00-02:00,yes,True,,"Мәңгілік Ел даңғылы, 16","+7 7172 248 111, +7 701 929 80 21",https://arka.kz/,Ресторан. Доступно на коляске.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/230409020
-wikidata:Q713955,Водно-зелёный бульвар,square,51.127208,71.436947,,,False,,,,,Бульвар Нуржол — сооружение с пешеходной зоной в новом административно-деловом центре Астаны на левом берегу реки Ишим. Собственно бульвар сформирован и стал одной из основных достопримечательностей города и страны. Некоторые интегрированные окружающие незавершенные объекты находятся на стадии строительства.,wikipedia,324,False,Wikidata,https://www.wikidata.org/wiki/Q713955
-wikidata:Q85758095,Круглая площадь,square,51.1308,71.4145,,,False,,,,,"Круглая площадь — городская площадь, одна из основных достопримечательностей в столице Казахстана, находится в самом центре Астаны, в окружении уникальных архитектурных объектов, скульптурных композиций и цветочных аллей.",wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q85758095
+wikidata:Q107451644,Demalys Promenade,square,51.165472,71.423111,,,False,,,,,"The Demalys Promenade, also known as Arbat, is a pedestrian zone located in the historical part of the Astana, Kazakhstan that encompasses the section of Azerbaijan Mambetov Street.",wikipedia,17,False,Wikidata,https://www.wikidata.org/wiki/Q107451644
+wikidata:Q713955,Водно-зелёный бульвар,square,51.127208,71.436947,,,False,,,,,Бульвар Нуржол — сооружение с пешеходной зоной в новом административно-деловом центре Астаны на левом берегу реки Ишим. Собственно бульвар сформирован и стал одной из основных достопримечательностей города и страны. Некоторые интегрированные окружающие незавершенные объекты находятся на стадии строительства.,wikipedia,295,False,Wikidata,https://www.wikidata.org/wiki/Q713955
 wikidata:Q48780885,Площадь Независимости,square,51.122,71.47,,,False,,,,,"Площадь Независимости — главная площадь Астаны, столицы Казахстана.",wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q48780885
 osm:way/1460537088,Astana Musical,theatre,51.122753,71.441765,,,True,,"Мәңгілік Ел даңғылы, 10/1",+77172705256,https://qazaqconcert.kz/,Центральный концертный зал «Казахстан» — концертный зал в городе Астана. Его также называют «Цветок пустыни». Спроектирован итальянским архитектором Манфреди Николетти. Является самой большой концертной площадкой в стране. Вместимость — 3500 гостей. Был открыт в 2009 году.,wikipedia,,False,OpenStreetMap,https://www.openstreetmap.org/way/1460537088
-osm:way/917478479,Астана Опера,theatre,51.135451,71.410753,,,True,,"Қонаев көшесі, 1",,https://astanaopera.kz/,"Государственный театр оперы и балета «Астана Опера» — театр в Астане, основанный по инициативе первого президента Казахстана Нурсултана Назарбаева. Здание театра, построенное в 2013 году, признано памятником архитектуры национального значения.",wikipedia,805,False,OpenStreetMap,https://www.openstreetmap.org/way/917478479
+osm:way/917478479,Астана Опера,theatre,51.135451,71.410753,,,True,,"Қонаев көшесі, 1",,https://astanaopera.kz/,"Государственный театр оперы и балета «Астана Опера» — театр в Астане, основанный по инициативе первого президента Казахстана Нурсултана Назарбаева. Здание театра, построенное в 2013 году, признано памятником архитектуры национального значения.",wikipedia,798,False,OpenStreetMap,https://www.openstreetmap.org/way/917478479
 osm:way/499328449,Астана балет,theatre,51.099235,71.419653,,,True,,"Ұлы Дала даңғылы, 43",,,Театр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/499328449
-wikidata:Q21843144,Астанинский цирк,theatre,51.14506,71.41901,,,True,,,,,"Астанинский цирк — развлекательное учреждение города Астаны, структурное подразделение управления культуры Астаны. Является единственным в городе и одним из трёх главных цирков Казахстана. Действует с 2005 года. Расположен на проспекте Кабанбай-батыра.",wikipedia,152,False,Wikidata,https://www.wikidata.org/wiki/Q21843144
-osm:way/917348929,Государственный Академический казахский музыкально-драматический театр им. К. Куанышбаева,theatre,51.120566,71.48009,,,True,,"Қалибек Қуанышбаев көшесі;​улица Калибек Куанышбаев, 8/1",,,"Казахский национальный музыкально-драматический театр имени Калибека Куанышбаева — учреждение культуры в Астане, основанное в 1991 году. Нынешнее здание театра было возведено в 2020 году по инициативе первого президента Республики Казахстан.",wikipedia,,False,OpenStreetMap,https://www.openstreetmap.org/way/917348929
+wikidata:Q21843144,Астанинский цирк,theatre,51.14506,71.41901,,,True,,,,,"Астанинский цирк — развлекательное учреждение города Астаны, структурное подразделение управления культуры Астаны. Является единственным в городе и одним из трёх главных цирков Казахстана. Действует с 2005 года. Расположен на проспекте Кабанбай-батыра.",wikipedia,142,False,Wikidata,https://www.wikidata.org/wiki/Q21843144
+osm:way/917348929,Государственный Академический казахский музыкально-драматический театр им. К. Куанышбаева,theatre,51.120559,71.479974,,,True,,"Қалибек Қуанышбаев көшесі;​улица Калибек Куанышбаев, 8/1",,,"Казахский национальный музыкально-драматический театр имени Калибека Куанышбаева — учреждение культуры в Астане, основанное в 1991 году. Нынешнее здание театра было возведено в 2020 году по инициативе первого президента Республики Казахстан.",wikipedia,,False,OpenStreetMap,https://www.openstreetmap.org/way/917348929
 osm:node/798212555,Государственный театр танца,theatre,51.179663,71.338797,,,True,,,,,Театр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/798212555
 osm:way/30014040,Жастар театры,theatre,51.190579,71.40579,,,True,,"Ілияс Есенберлин көшесі, 10",,,Театр.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/30014040
 wikidata:Q97496724,Здание кинотеатра «Октябрь»,theatre,51.167994,71.418413,,,True,,,,,Здание кинотеатра «Октябрь» — памятник архитектуры начала XX века в Астане. Входит в список памятников истории и культуры местного значения.,wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q97496724
@@ -1307,11 +1264,11 @@ osm:node/2349675581,Театр кукол,theatre,51.158485,71.428707,,,True,,,,
 osm:way/1449322354,Fame City,theme_park,51.132534,71.40388,,,False,,,,,Парк развлечений.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/way/1449322354
 osm:node/2641415781,Смотровая точка,viewpoint,51.123012,71.455415,,,False,,,,,Смотровая площадка.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/2641415781
 osm:node/10168968309,Ailand,water_park,51.147943,71.415876,,,True,,,,,Аквапарк.,tags,,False,OpenStreetMap,https://www.openstreetmap.org/node/10168968309
-wikidata:Q120868806,Абиш ата Назарбай,worship,51.13503,71.47109,,,True,,,,,"Абиш ата Назарбай — маленькая мечеть, для строителей и работников общественной организации, волонтеров строющегося медресе для девушек расположенная в столице Казахстана городе Астана.",wikipedia,62,False,Wikidata,https://www.wikidata.org/wiki/Q120868806
-wikidata:Q120868807,Альжан ана,worship,51.0413,71.4397,,,True,,,,,"Альжан ана — мечеть, расположенная в столице Казахстана городе Астана.",wikipedia,88,False,Wikidata,https://www.wikidata.org/wiki/Q120868807
-osm:node/4902164954,Бейт Рахель Хабад Любавич,worship,51.157334,71.461711,,,True,,,+7 (7172) 37-67-70,https://www.chabad.kz/,"Beit Rachel Synagogue is a synagogue in Astana, Kazakhstan. Opened on September 7, 2004, it is the largest synagogue in Central Asia. Its opening ceremony was attended by President of Kazakhstan Nursultan Nazarbayev and Chief Ashkenazi Rabbi of Israel Yona Metzger.",wikipedia,222,False,OpenStreetMap,https://www.openstreetmap.org/node/4902164954
+wikidata:Q120868806,Абиш ата Назарбай,worship,51.13503,71.47109,,,True,,,,,"Абиш ата Назарбай — маленькая мечеть, для строителей и работников общественной организации, волонтеров строющегося медресе для девушек расположенная в столице Казахстана городе Астана.",wikipedia,50,False,Wikidata,https://www.wikidata.org/wiki/Q120868806
+wikidata:Q120868807,Альжан ана,worship,51.0413,71.4397,,,True,,,,,"Альжан ана — мечеть, расположенная в столице Казахстана городе Астана.",wikipedia,84,False,Wikidata,https://www.wikidata.org/wiki/Q120868807
+osm:node/4902164954,Бейт Рахель Хабад Любавич,worship,51.157334,71.461711,,,True,,,+7 (7172) 37-67-70,https://www.chabad.kz/,"Beit Rachel Synagogue is a synagogue in Astana, Kazakhstan. Opened on September 7, 2004, it is the largest synagogue in Central Asia. Its opening ceremony was attended by President of Kazakhstan Nursultan Nazarbayev and Chief Ashkenazi Rabbi of Israel Yona Metzger.",wikipedia,209,False,OpenStreetMap,https://www.openstreetmap.org/node/4902164954
 wikidata:Q1899549,Кафедральный собор в честь Успения Пресвятой Богородицы,worship,51.149603,71.481481,,,True,,,,,Кафедральный собор в честь Успения Пресвятой Богородицы — кафедральный собор Астанайской епархии в Астане.,wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q1899549
-osm:relation/16827715,Мечеть Абу Насыра аль-Фараби,worship,51.126709,71.415768,,,True,,"Қабанбай Батыр даңғылы, 36",,,"Абу Насыра аль-Фараби — мечеть, расположенная в Астане. До открытия мечети Хазрет Султан являлась самой большой мечетью в Казахстане и в Центральной Азии. Мечеть имеет четыре минарета высотой по 62 метра, высота главного купола 43 метра, а общая площадь равна 3930 м².",wikipedia,442,False,OpenStreetMap,https://www.openstreetmap.org/relation/16827715
+osm:relation/16827715,Мечеть Абу Насыра аль-Фараби,worship,51.126709,71.415768,,,True,,"Қабанбай Батыр даңғылы, 36",,,"Абу Насыра аль-Фараби — мечеть, расположенная в Астане. До открытия мечети Хазрет Султан являлась самой большой мечетью в Казахстане и в Центральной Азии. Мечеть имеет четыре минарета высотой по 62 метра, высота главного купола 43 метра, а общая площадь равна 3930 м².",wikipedia,416,False,OpenStreetMap,https://www.openstreetmap.org/relation/16827715
 wikidata:Q25502203,Садуакас кажы Гылмани,worship,51.174433,71.433663,,,True,,,,,"Садуакас кажы Гылмани — мечеть, расположенная в столице Казахстана городе Астана. Мечеть Садуакас кажы Гылмани является первой построенной в Астане и одной из первых мечетей во всём Казахстане с момента независимости.",wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q25502203
 wikidata:Q16538413,Собор Божией Матери Неустанной Помощи,worship,51.153674,71.451843,,,True,,,,,"Собор Божией Матери Неустанной Помощи — католический собор в городе Астана — столице Республики Казахстан. Относится к Астанинскому деканату Архиепархии Святой Марии в Астане Католической церкви. Архиепископ — Томаш Бернард Пэта, член Конгрегации по делам духовенства Католической церкви",wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q16538413
 wikidata:Q113675887,Центральная мечеть города Астаны,worship,51.0725,71.4095,,,True,,,,,"Мечеть Нурсултан — соборная мечеть в Астане, самая большая по вместимости мечеть Казахстана и Центральной Азии.",wikipedia,,False,Wikidata,https://www.wikidata.org/wiki/Q113675887
