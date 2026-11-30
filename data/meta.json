@@ -1,35 +1,35 @@
 {
- "collected_at": "2026-11-23T11:49:27+00:00",
+ "collected_at": "2026-11-30T12:55:54+00:00",
  "bbox": {
   "south": 50.98,
   "west": 71.2,
   "north": 51.3,
   "east": 71.75
  },
- "total": 1277,
- "anchors": 144,
+ "total": 1325,
+ "anchors": 146,
  "by_source": {
-  "OpenStreetMap": 1238,
-  "Wikidata": 39
+  "OpenStreetMap": 1285,
+  "Wikidata": 40
  },
  "by_category": {
-  "cafe": 338,
-  "playground": 315,
-  "restaurant": 174,
+  "cafe": 349,
+  "playground": 346,
+  "restaurant": 176,
   "park": 128,
-  "bar": 106,
+  "bar": 107,
+  "monument": 52,
   "mall": 51,
-  "monument": 48,
-  "attraction": 36,
+  "attraction": 35,
   "worship": 12,
-  "cinema": 11,
   "theatre": 11,
+  "cinema": 10,
   "museum": 9,
   "library": 8,
   "arts_centre": 7,
   "garden": 4,
+  "square": 4,
   "nightclub": 3,
-  "square": 3,
   "gallery": 2,
   "ice_rink": 2,
   "aquarium": 1,
@@ -43,13 +43,13 @@
   "water_park": 1
  },
  "coverage_pct": {
-  "named": 68.1,
-  "opening_hours": 20.4,
-  "wheelchair": 4.8,
-  "contacts": 13.3,
-  "description_wikipedia": 4.9,
+  "named": 66.9,
+  "opening_hours": 20.5,
+  "wheelchair": 4.7,
+  "contacts": 13.1,
+  "description_wikipedia": 4.7,
   "description_osm": 0.1,
-  "description_from_tags": 95.1,
+  "description_from_tags": 95.2,
   "possibly_closed": 0.0
  },
  "sources": [
